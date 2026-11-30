@@ -4,6 +4,7 @@ import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import TheRaVaoCang from "./TheRaVaoCang.jsx";
 import InVeXePage from "./InVeXePage.jsx";
 import KiemTraPage from "./KiemTraPage.jsx";
+import PhanCaPage from "./PhanCaPage.jsx";
 import "./index.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
@@ -18,6 +19,7 @@ ReactDOM.createRoot(document.getElementById("root")).render(
           element={<Navigate to="/the-ra-vao-cang" replace />}
         />
         <Route path="/in-ve-xe" element={<InVeXePage />} />
+        <Route path="/phan-ca" element={<PhanCaPage />} />
       </Routes>
     </BrowserRouter>
   </React.StrictMode>,
