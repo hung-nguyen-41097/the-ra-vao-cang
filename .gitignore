@@ -2,3 +2,6 @@
 .env*
 node_modules/
 dist/
+
+# Excel files in public (may contain staff data)
+public/*.xlsx
